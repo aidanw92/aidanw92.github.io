@@ -1,16 +1,17 @@
 ### How to use this document
-# 1. Fill in your info
+# 1. 
 # 2. Re-excecute the build in the command line with: bundle exec jekyll serve
 # 3. Push to github
 # NOTE: it looks like you need to rebuild + repush everytime you update this _config.yml file
 
 ### Site Settings ###
-title               : IS445 Jekyll Template 
+title               : Aidan Wright's Website
+ 
 description         : >-
-                      I am definitely not a corgi!
+ Political Science and History student @ Illinois                   
 baseurl             : ""   # Change to empty quotes if you are hosting your site at <your-username>.github.io directly,
 #                                             otherwise will be hosted at <your-username>.github.io/{{base_url}}
-repository          :                     # Change to <your-username> for github OR, if that doesn't work <your-username>/<your-username>.github.io (or remove it if you don't need remote projects) -- for example, I would put "jnaiman" without the quotes after the ":" here
+repository          : aidanw92/aidanw92.github.io                     # Change to <your-username> for github OR, if that doesn't work <your-username>/<your-username>.github.io (or remove it if you don't need remote projects) -- for example, I would put "jnaiman" without the quotes after the ":" here
 open_new_tab        : false                             # Opens external URLs in new tab (works for posts, projects and navbar only)
 
 
@@ -36,13 +37,13 @@ nav_exclude:                                            # The following paths ar
 
 ### Author Info ###
 author:
-  name              : A. P. Corgi
-  image             : https://media.tenor.com/8RcIoWTKYR4AAAAe/scuze-corgi.png
+  name              : Aidan Wright
+  image             : assets/images/headshot.jpg
 #  behance           : your_username
 # dribbble          : your_username
-  email             : username@domain.com
+  email             : aidanrw3@illinois.edu
 #  facebook          : your_username
-  github            : jnaiman # JPN
+  github            : aidanw92
 # gitlab            : your_username
 # instagram         : your_username
 # kaggle            : your_username
@@ -53,9 +54,9 @@ author:
 # stackoverflow     : your_user_id
 # tumblr            : your_username.tumblr.com
 #  twitch            : your_username
-  twitter           : your_username
+#  twitter           : 
 #  vimeo             : your_username
-  youtube           : your_channel_name
+#  youtube           : your_channel_name
 # keybase           : your_username
 
 
