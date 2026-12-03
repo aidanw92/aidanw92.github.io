@@ -1,8 +1,8 @@
 ---
-name: Vega Lite Example Project
-tools: [Python, HTML, vega-lite]
-image: assets/pngs/cars.png
-description: This is a "showcase" project that uses vega-lite for interactive viz!
+name: La Liga Home Field Advantage Article
+tools: [Python, HTML, Altair]
+image: assets/pngs/camp-nou-fc-5120x2880-19436.png
+description: An article examining trends in LaLiga home field advantage submitted as a final project
 custom_js:
   - vega.min
   - vega-lite.min
