@@ -11,27 +11,19 @@ custom_js:
 ---
 
 
-# How the COVID-19 Lockdown affected LaLiga Homefield Advantage
+# How the COVID-19 Lockdown affected LaLiga Home Field Advantage
 By: Aidan Wright (Solo Group)
 
 As someone who has played and watched soccer since I was little, I have always been aware of the idea of 'home field advantage'. I always assumed that it was better for a team to play in front of their home fans and on their home grounds. I have even felt the effect personally. During my Sophomore year of high school, we had to play home games and practice on this really bumpy and muddy field. Since we had grown used to the field, we played more confidently than the away teams who had to cope with the uneven terrain. The COVID-19 lockdown shut down the soccer world completely. After a brief shutdown, soccer games generally restarted at the beginning of the 2020-2021 season(August). The caveat was that fans were not allowed to attend the games. Because of this, the entirety of the 2020-2021 season was essentially held behind closed doors.
 
 This incredibly unique situation allows us to look into how the loss of fans affected LaLiga teams and see if the age old belief in home-field advantage is really true. In this article, I will walk through a few charts to help us better locate the potential effects of the lockdown.
 
-## Average Points Across Seasons
+## Average Points By Team Across Seasons
 <vegachart schema-url="{{ site.baseurl }}/assets/json/Avg_Pts.json" style="width: 100%"></vegachart>
 
+In professional soccer, points are how standings are calculated. A win is three points, a loss is zero, and a tie is one. We generally would assume that a team would have a higher average points per game at home than away. Filtering through the teams on this chart, we can see that this is generally true. Looking at the 2020 season, we can see that there seems to be a slight neutralization of this trend for many of the teams. Based on this, it would seem that the loss of fans did affect the result of at least some of the LaLiga games from the 2020-2021 season. To further inquire about this, we can take a look at league-wide data rather than looking at individual teams.
 
-
-
-
-
-
-
-
-
-
-
+##League-Wide Seasonal Win Percentage
 <vegachart schema-url="{{ site.baseurl }}/assets/json/home_win_rate.json" style="width: 100%"></vegachart>
 
 
