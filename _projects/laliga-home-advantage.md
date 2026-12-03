@@ -18,7 +18,20 @@ As someone who has played and watched soccer since I was little, I have always b
 
 This incredibly unique situation allows us to look into how the loss of fans affected LaLiga teams and see if the age old belief in home-field advantage is really true. In this article, I will walk through a few charts to help us better locate the potential effects of the lockdown.
 
-## Average Points Accross Seasons
+## Average Points Across Seasons
+<vegachart schema-url="{{ site.baseurl }}/assets/json/Avg_Pts.json" style="width: 100%"></vegachart>
+
+
+
+
+
+
+
+
+
+
+
+
 <vegachart schema-url="{{ site.baseurl }}/assets/json/home_win_rate.json" style="width: 100%"></vegachart>
 
 
