@@ -23,7 +23,7 @@ This incredibly unique situation allows us to look into how the loss of fans aff
 
 In professional soccer, points are how standings are calculated. A win is three points, a loss is zero, and a tie is one. We generally would assume that a team would have a higher average points per game at home than away. Filtering through the teams on this chart, we can see that this is generally true. Looking at the 2020 season, we can see that there seems to be a slight neutralization of this trend for many of the teams. Based on this, it would seem that the loss of fans did affect the result of at least some of the LaLiga games from the 2020-2021 season. To further inquire about this, we can take a look at league-wide data rather than looking at individual teams.
 
-##League-Wide Seasonal Win Percentage
+## League-Wide Seasonal Win Percentage
 <vegachart schema-url="{{ site.baseurl }}/assets/json/home_win_rate.json" style="width: 100%"></vegachart>
 
 
