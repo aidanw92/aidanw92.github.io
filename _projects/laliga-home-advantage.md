@@ -2,7 +2,7 @@
 name: La Liga Home Field Advantage Article
 tools: [Python, HTML, Altair]
 image: assets/pngs/camp-nou-fc-5120x2880-19436.png
-description: An article examining trends in LaLiga home field advantage submitted as a final project
+description: An article examining trends in LaLiga home-field advantage submitted as a final project
 custom_js:
   - vega.min
   - vega-lite.min
@@ -26,46 +26,27 @@ In professional soccer, points are how standings are calculated. A win is three 
 ## League-Wide Seasonal Win Percentage
 <vegachart schema-url="{{ site.baseurl }}/assets/json/home_win_rate.json" style="width: 100%"></vegachart>
 
-Looking at the highlighted bar, the COVID season does seem to be an outlier. It is not incredibly different from the rest of the percentages, but it is noticeable. It is certainly the furthest point from the mean of 47%. If we turn to the next year, we can see that it is the second-lowest percentage. This is likely because there was only limited attendance allowed in LaLiga for the 2021-2022 season. Fans were allowed back in full capacity starting in March of 2022 for the last month of the season. The 2022-2023 season, the first since before COVID that stadiums were filled for the whole season, saw a massive uptick in home winning percentage, demonstrating the importance of having fans back. Taking the two abnormal seasons together, the effect that COVID had on LaLiga is obvious. Although it might not have completely neutralized the benefit of the home crowd, it did dull it.
+Looking at the highlighted bar, the COVID season does seem to be an outlier. It is not incredibly different from the rest of the percentages, but it is noticeable. It is certainly the furthest point from the mean of 47%. If we turn to the next year, we can see that it is the second-lowest percentage. This is likely because there was only limited attendance allowed in LaLiga for the 2021-2022 season. Fans were allowed back at full capacity starting in March of 2022 for the last month of the season. The 2022-2023 season, the first since before COVID that stadiums were filled for the whole season, saw a massive uptick in home winning percentage, demonstrating the importance of having fans back. Taken together, the two abnormal seasons make COVID's effect on LaLiga obvious. Although it might not have completely neutralized the benefit of the home crowd, it did dull it.
 
 ## A Look at Shots and Goals
 <vegachart schema-url="{{ site.baseurl }}/assets/json/shot_goals_rate-2.json" style="width: 100%"></vegachart>
 
+Looking at the shots and goals averages per season. We can see a modest change in goal rates during the 2020 season, as the home and away goals got closer together. The real impact was in the shots. The average home shots went down dramatically during the 2020 season. The away shots did as well. This might indicate a slower pace in the game. This could be due to lower fitness or a loss in fan support. Either way, it shows that COVID-19 affected the game of soccer in many ways.
 
+## Contextual studies
 
-Example comes from this [great blog post right here](https://blog.4dcu.be/programming/2021/05/03/Interactive-Visualizations.html) that was also used in [our test import script](https://github.com/UIUC-iSchool-DataViz/is445_bcubcg_fall2022/blob/main/week01/test_imports_week01.ipynb).
+This article provides only a brief intro to the effects of COVID on soccer. Other studies, including this one, took a look at home field advantage across [European leagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC8313421/#Sec20). 
 
-We can use a vegachart HTML tag like so:
-
-```
-<vegachart schema-url="{{ site.baseurl }}/assets/json/cars.json" style="width: 100%"></vegachart>
-```
-
-<vegachart schema-url="{{ site.baseurl }}/assets/json/cars.json" style="width: 100%"></vegachart>
-
-In theory, you can also use [Jekyll hooks](https://jekyllrb.com/docs/plugins/hooks/) to do it, but I haven't figured out a way that looks nice yet.
-
+Regardless of the true effects that the pandemic had on the game, players and fans alike felt the loss in community that stadiums bring us. By now we have returned to normality and attending games feels natural, but it is important to remember what it is like when that privilege is lost.
 
 ## Search The Data & Methods
 
-Below is where we can put some links to both the data and the analysis code as buttons:
+The original dataset and Python notebook used to create these visualizations are available below.
 
-```
 <div class="left">
-{% include elements/button.html link="https://github.com/vega/vega/blob/main/docs/data/cars.json" text="The Data" %}
+{% include elements/button.html link="[https://github.com/vega/vega/blob/main/docs/data/cars.json](https://github.com/aidanw92/aidanw92.github.io/blob/main/assets/data/laliga_matches_clean.csv)" text="The Data" %}
 </div>
 
 <div class="right">
-{% include elements/button.html link="https://blog.4dcu.be/programming/2021/05/03/Interactive-Visualizations.html" text="The Analysis" %}
-</div>
-```
-
-<!-- these are written in a combo of html and liquid --> 
-
-<div class="left">
-{% include elements/button.html link="https://github.com/vega/vega/blob/main/docs/data/cars.json" text="The Data" %}
-</div>
-
-<div class="right">
-{% include elements/button.html link="https://github.com/jnaiman/online_cv_public/blob/main/python_notebooks/test_generate_plots.ipynb" text="The Analysis" %}
+{% include elements/button.html link="[https://github.com/jnaiman/online_cv_public/blob/main/python_notebooks/test_generate_plots.ipynb](https://github.com/aidanw92/aidanw92.github.io/blob/main/python_notebooks/Workbook-2.ipynb)" text="The Analysis" %}
 </div>
