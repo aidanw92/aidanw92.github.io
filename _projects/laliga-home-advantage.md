@@ -44,7 +44,7 @@ Regardless of the true effects that the pandemic had on the game, players and fa
 The original dataset and Python notebook used to create these visualizations are available below.
 
 <div class="left">
-{% include elements/button.html link="[https://github.com/vega/vega/blob/main/docs/data/cars.json](https://github.com/aidanw92/aidanw92.github.io/blob/main/assets/data/laliga_matches_clean.csv)" text="The Data" %}
+{% include elements/button.html link="https://github.com/aidanw92/aidanw92.github.io/blob/c197ea6c01b6d823019cc656812cf2b4e6159006/assets/data/laliga_matches_clean.csv" text="The Data" %}
 </div>
 
 <div class="right">
