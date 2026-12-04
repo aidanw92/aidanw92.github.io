@@ -48,5 +48,5 @@ The original dataset and Python notebook used to create these visualizations are
 </div>
 
 <div class="right">
-{% include elements/button.html link="[https://github.com/jnaiman/online_cv_public/blob/main/python_notebooks/test_generate_plots.ipynb](https://github.com/aidanw92/aidanw92.github.io/blob/main/python_notebooks/Workbook-2.ipynb)" text="The Analysis" %}
+{% include elements/button.html link="https://github.com/aidanw92/aidanw92.github.io/blob/55297340c0fafe0f1b1b71baae7509c100145725/python_notebooks/Workbook-2.ipynb" text="The Analysis" %}
 </div>
