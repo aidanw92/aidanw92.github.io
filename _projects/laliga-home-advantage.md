@@ -29,7 +29,7 @@ In professional soccer, points are how standings are calculated. A win is three 
 Looking at the highlighted bar, the COVID season does seem to be an outlier. It is not incredibly different from the rest of the percentages, but it is noticeable. It is certainly the furthest point from the mean of 47%. If we turn to the next year, we can see that it is the second-lowest percentage. This is likely because there was only limited attendance allowed in LaLiga for the 2021-2022 season. Fans were allowed back at full capacity starting in March of 2022 for the last month of the season. The 2022-2023 season, the first since before COVID that stadiums were filled for the whole season, saw a massive uptick in home winning percentage, demonstrating the importance of having fans back. Taken together, the two abnormal seasons make COVID's effect on LaLiga obvious. Although it might not have completely neutralized the benefit of the home crowd, it did dull it.
 
 ## A Look at Shots and Goals
-<vegachart schema-url="{{ site.baseurl }}/assets/json/shot_goals_rate-2.json" style="width: 100%"></vegachart>
+<vegachart schema-url="{{ site.baseurl }}/assets/json/shot_goals_rate-3.json" style="width: 100%"></vegachart>
 
 Looking at the shots and goals averages per season. We can see a modest change in goal rates during the 2020 season, as the home and away goals got closer together. The real impact was in the shots. The average home shots went down dramatically during the 2020 season. The away shots did as well. This might indicate a slower pace in the game. This could be due to lower fitness or a loss in fan support. Either way, it shows that COVID-19 affected the game of soccer in many ways.
 
